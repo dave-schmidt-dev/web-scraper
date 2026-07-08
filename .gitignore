@@ -3,3 +3,7 @@ __pycache__/
 *.pyc
 .DS_Store
 *.csv
+HISTORY.md
+TASKS.md
+history.md
+tasks.md
